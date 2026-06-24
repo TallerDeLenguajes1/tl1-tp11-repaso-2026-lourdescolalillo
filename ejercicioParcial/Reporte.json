@@ -1,17 +1,1 @@
-[
-    {
-        "Nombre": "Teclado Mec\u00E1nico",
-        "StockTotal1": 1026.00,
-        "NecesitoStock1": false
-    },
-    {
-        "Nombre": "Monitor 24 Pulgadas",
-        "StockTotal1": 1050.00,
-        "NecesitoStock1": false
-    },
-    {
-        "Nombre": "Mouse \u00D3ptico",
-        "StockTotal1": 0.00,
-        "NecesitoStock1": true
-    }
-]
+[{"Nombre":"Teclado Mec\u00E1nico","StockTotal1":1026.00,"NecesitoStock1":false},{"Nombre":"Monitor 24 Pulgadas","StockTotal1":1050.00,"NecesitoStock1":false},{"Nombre":"Mouse \u00D3ptico","StockTotal1":0.00,"NecesitoStock1":true}]

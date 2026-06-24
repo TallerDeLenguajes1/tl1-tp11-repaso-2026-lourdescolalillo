@@ -4,7 +4,7 @@ using System.IO;
 
 public class AccesoDatos
 {
-    public List<Producto>? leerArchivoJson()
+    public List<Producto> leerArchivoJson()
     {
         string productoJson = File.ReadAllText("productos1.json");
         List<Producto> productos = JsonSerializer.Deserialize<List<Producto>>(productoJson);
